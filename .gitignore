@@ -26,3 +26,4 @@ dist-ssr
 # AI tool configs
 .claude/
 .trae/
+.superpowers/
